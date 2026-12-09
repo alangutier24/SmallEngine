@@ -130,6 +130,19 @@ Procedural_App/fast:
 .PHONY : Procedural_App/fast
 
 #=============================================================================
+# Target rules for targets named ufbx
+
+# Build rule for target.
+ufbx: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ufbx
+.PHONY : ufbx
+
+# fast build rule for target.
+ufbx/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/build
+.PHONY : ufbx/fast
+
+#=============================================================================
 # Target rules for targets named glad
 
 # Build rule for target.
@@ -165,6 +178,30 @@ app/procedural_app.s: app/procedural_app.cpp.s
 app/procedural_app.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.s
 .PHONY : app/procedural_app.cpp.s
+
+dependencies/fbx/ufbx.o: dependencies/fbx/ufbx.c.o
+.PHONY : dependencies/fbx/ufbx.o
+
+# target to build an object file
+dependencies/fbx/ufbx.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/dependencies/fbx/ufbx.c.o
+.PHONY : dependencies/fbx/ufbx.c.o
+
+dependencies/fbx/ufbx.i: dependencies/fbx/ufbx.c.i
+.PHONY : dependencies/fbx/ufbx.i
+
+# target to preprocess a source file
+dependencies/fbx/ufbx.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/dependencies/fbx/ufbx.c.i
+.PHONY : dependencies/fbx/ufbx.c.i
+
+dependencies/fbx/ufbx.s: dependencies/fbx/ufbx.c.s
+.PHONY : dependencies/fbx/ufbx.s
+
+# target to generate assembly for a file
+dependencies/fbx/ufbx.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/dependencies/fbx/ufbx.c.s
+.PHONY : dependencies/fbx/ufbx.c.s
 
 src/camera.o: src/camera.cpp.o
 .PHONY : src/camera.o
@@ -392,9 +429,13 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... Procedural_App"
 	@echo "... glad"
+	@echo "... ufbx"
 	@echo "... app/procedural_app.o"
 	@echo "... app/procedural_app.i"
 	@echo "... app/procedural_app.s"
+	@echo "... dependencies/fbx/ufbx.o"
+	@echo "... dependencies/fbx/ufbx.i"
+	@echo "... dependencies/fbx/ufbx.s"
 	@echo "... src/camera.o"
 	@echo "... src/camera.i"
 	@echo "... src/camera.s"

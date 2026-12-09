@@ -1,4 +1,5 @@
 /Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles/Procedural_App.dir
+/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles/ufbx.dir
 /Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles/edit_cache.dir
 /Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles/rebuild_cache.dir
 /Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/dependencies/glad/CMakeFiles/glad.dir

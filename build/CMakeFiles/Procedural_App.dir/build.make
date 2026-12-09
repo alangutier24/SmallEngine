@@ -239,6 +239,7 @@ Procedural_App: CMakeFiles/Procedural_App.dir/src/input.cpp.o
 Procedural_App: CMakeFiles/Procedural_App.dir/src/objloader.cpp.o
 Procedural_App: CMakeFiles/Procedural_App.dir/src/perlin.cpp.o
 Procedural_App: CMakeFiles/Procedural_App.dir/build.make
+Procedural_App: libufbx.a
 Procedural_App: /opt/homebrew/lib/libglfw.3.5.dylib
 Procedural_App: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework
 Procedural_App: dependencies/glad/libglad.a

@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DRESOURCE_DIR="\"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/resources\""
 
-CXX_INCLUDES = -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/include" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/dependencies" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/resources" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/app" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/dependencies/glad/include" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine" -isystem /opt/homebrew/include -iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
+CXX_INCLUDES = -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/include" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/dependencies" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/resources" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/app" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/dependencies/fbx" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/dependencies/glad/include" -I"/Users/alangutierrezramirez/Desktop/My Games/SmallEngine" -isystem /opt/homebrew/include -iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
 
 CXX_FLAGSarm64 = -O3 -DNDEBUG -arch arm64
 

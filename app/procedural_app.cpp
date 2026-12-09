@@ -110,6 +110,7 @@ ProceduralApp::ProceduralApp(int width, int height, const char* title)
     resourcesReady = LoadResources();
 }
 
+glm::mat4 transform_test(1.0f);
 bool ProceduralApp::LoadResources()
 {
     meshShader   = std::make_unique<Shader>(RESOURCE_DIR "/shaders/mtl.vert",
@@ -215,6 +216,7 @@ bool ProceduralApp::LoadResources()
     CreateMap();
     CreateTerrain();
     LoadTestResources();
+    transform_test = glm::translate(transform_test, glm::vec3(10.0f, -9.0f, -10.0f));
 
     return true;
 }
@@ -545,10 +547,9 @@ void ProceduralApp::Update(float deltaTime)
     (void)deltaTime;
 }
 
-glm::mat4 transform_test(1.0f);
 void ProceduralApp::Render()
 {
-    transform_test = glm::translate(transform_test, glm::vec3(10.0f, -9.0f, -10.0f));
+    
     renderer.BeginFrame(camera);
 
     meshShader->Bind();

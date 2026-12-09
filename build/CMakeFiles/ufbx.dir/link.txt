@@ -1,0 +1,2 @@
+/usr/bin/ar qc libufbx.a CMakeFiles/ufbx.dir/dependencies/fbx/ufbx.c.o
+/usr/bin/ranlib libufbx.a

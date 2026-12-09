@@ -10,6 +10,12 @@ target_compile_definitions(Procedural_App PRIVATE
     RESOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}/resources"
 )
 
+add_library(ufbx STATIC dependencies/fbx/ufbx.c)
+
+target_include_directories(ufbx PUBLIC dependencies/fbx/)
+
+target_link_libraries(Procedural_App ufbx)
+
 find_package(glfw3 3.4 REQUIRED)
 
 target_link_libraries(Procedural_App glfw)
