@@ -1029,4 +1029,5 @@ CMakeFiles/Small_Engine.dir/main.cpp.o: \
   /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/dependencies/glm/gtc/../matrix.hpp \
   /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/include/shader.h \
   /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/include/mesh.h \
-  /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/include/material.h
+  /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/include/material.h \
+  /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/include/objloader.h

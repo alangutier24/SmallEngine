@@ -23,6 +23,7 @@ public:
 
     void Draw(const Mesh& mesh, Shader& shader, const glm::mat4& model);
     void DrawSubmesh(const Mesh& mesh, Shader& shader, const glm::mat4& model, size_t index);
+    void DrawSubmeshFast(const Mesh& mesh, Shader& shader, const glm::mat4& model, size_t index);
     void DrawVolumetric(const Mesh& mesh, Shader& shader, const glm::mat4& modelm, float time);
     void DrawSmoke(const Mesh& mesh, Shader& shader, const glm::mat4& model, float time);
 

@@ -19,11 +19,11 @@ public:
     const glm::vec3& GetFront()    const { return front; }
 
 public:
-    float speed       = 3.5f;
-    float sensitivity = 0.1f;
+    float speed       = 15.0f;
+    float sensitivity = 0.25f;
     float fov         = 45.0f;
     float nearPlane   = 0.1f;
-    float farPlane    = 100.0f;
+    float farPlane    = 250.0f;
 
 private:
     void UpdateVectors();

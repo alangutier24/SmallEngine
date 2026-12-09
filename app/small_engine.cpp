@@ -1,10 +1,5 @@
 #include "small_engine.h"
 
-#include "objloader.h"
-#include <memory>
-
-#include <cstdio>
-
 SmallEngine::SmallEngine(int width, int height, const char* title)
     : window(width, height, title),
       input(window),

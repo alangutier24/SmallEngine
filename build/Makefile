@@ -117,17 +117,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named Small_Engine
+# Target rules for targets named Procedural_App
 
 # Build rule for target.
-Small_Engine: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Small_Engine
-.PHONY : Small_Engine
+Procedural_App: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Procedural_App
+.PHONY : Procedural_App
 
 # fast build rule for target.
-Small_Engine/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/build
-.PHONY : Small_Engine/fast
+Procedural_App/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/build
+.PHONY : Procedural_App/fast
 
 #=============================================================================
 # Target rules for targets named glad
@@ -142,36 +142,36 @@ glad/fast:
 	$(MAKE) $(MAKESILENT) -f dependencies/glad/CMakeFiles/glad.dir/build.make dependencies/glad/CMakeFiles/glad.dir/build
 .PHONY : glad/fast
 
-main.o: main.cpp.o
-.PHONY : main.o
+app/procedural_app.o: app/procedural_app.cpp.o
+.PHONY : app/procedural_app.o
 
 # target to build an object file
-main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/main.cpp.o
-.PHONY : main.cpp.o
+app/procedural_app.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.o
+.PHONY : app/procedural_app.cpp.o
 
-main.i: main.cpp.i
-.PHONY : main.i
+app/procedural_app.i: app/procedural_app.cpp.i
+.PHONY : app/procedural_app.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/main.cpp.i
-.PHONY : main.cpp.i
+app/procedural_app.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.i
+.PHONY : app/procedural_app.cpp.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+app/procedural_app.s: app/procedural_app.cpp.s
+.PHONY : app/procedural_app.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/main.cpp.s
-.PHONY : main.cpp.s
+app/procedural_app.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.s
+.PHONY : app/procedural_app.cpp.s
 
 src/camera.o: src/camera.cpp.o
 .PHONY : src/camera.o
 
 # target to build an object file
 src/camera.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/camera.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/camera.cpp.o
 .PHONY : src/camera.cpp.o
 
 src/camera.i: src/camera.cpp.i
@@ -179,7 +179,7 @@ src/camera.i: src/camera.cpp.i
 
 # target to preprocess a source file
 src/camera.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/camera.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/camera.cpp.i
 .PHONY : src/camera.cpp.i
 
 src/camera.s: src/camera.cpp.s
@@ -187,7 +187,7 @@ src/camera.s: src/camera.cpp.s
 
 # target to generate assembly for a file
 src/camera.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/camera.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/camera.cpp.s
 .PHONY : src/camera.cpp.s
 
 src/input.o: src/input.cpp.o
@@ -195,7 +195,7 @@ src/input.o: src/input.cpp.o
 
 # target to build an object file
 src/input.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/input.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/input.cpp.o
 .PHONY : src/input.cpp.o
 
 src/input.i: src/input.cpp.i
@@ -203,7 +203,7 @@ src/input.i: src/input.cpp.i
 
 # target to preprocess a source file
 src/input.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/input.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/input.cpp.i
 .PHONY : src/input.cpp.i
 
 src/input.s: src/input.cpp.s
@@ -211,7 +211,7 @@ src/input.s: src/input.cpp.s
 
 # target to generate assembly for a file
 src/input.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/input.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/input.cpp.s
 .PHONY : src/input.cpp.s
 
 src/material.o: src/material.cpp.o
@@ -219,7 +219,7 @@ src/material.o: src/material.cpp.o
 
 # target to build an object file
 src/material.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/material.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/material.cpp.o
 .PHONY : src/material.cpp.o
 
 src/material.i: src/material.cpp.i
@@ -227,7 +227,7 @@ src/material.i: src/material.cpp.i
 
 # target to preprocess a source file
 src/material.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/material.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/material.cpp.i
 .PHONY : src/material.cpp.i
 
 src/material.s: src/material.cpp.s
@@ -235,7 +235,7 @@ src/material.s: src/material.cpp.s
 
 # target to generate assembly for a file
 src/material.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/material.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/material.cpp.s
 .PHONY : src/material.cpp.s
 
 src/mesh.o: src/mesh.cpp.o
@@ -243,7 +243,7 @@ src/mesh.o: src/mesh.cpp.o
 
 # target to build an object file
 src/mesh.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/mesh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/mesh.cpp.o
 .PHONY : src/mesh.cpp.o
 
 src/mesh.i: src/mesh.cpp.i
@@ -251,7 +251,7 @@ src/mesh.i: src/mesh.cpp.i
 
 # target to preprocess a source file
 src/mesh.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/mesh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/mesh.cpp.i
 .PHONY : src/mesh.cpp.i
 
 src/mesh.s: src/mesh.cpp.s
@@ -259,7 +259,7 @@ src/mesh.s: src/mesh.cpp.s
 
 # target to generate assembly for a file
 src/mesh.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/mesh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/mesh.cpp.s
 .PHONY : src/mesh.cpp.s
 
 src/objloader.o: src/objloader.cpp.o
@@ -267,7 +267,7 @@ src/objloader.o: src/objloader.cpp.o
 
 # target to build an object file
 src/objloader.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/objloader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/objloader.cpp.o
 .PHONY : src/objloader.cpp.o
 
 src/objloader.i: src/objloader.cpp.i
@@ -275,7 +275,7 @@ src/objloader.i: src/objloader.cpp.i
 
 # target to preprocess a source file
 src/objloader.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/objloader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/objloader.cpp.i
 .PHONY : src/objloader.cpp.i
 
 src/objloader.s: src/objloader.cpp.s
@@ -283,15 +283,39 @@ src/objloader.s: src/objloader.cpp.s
 
 # target to generate assembly for a file
 src/objloader.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/objloader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/objloader.cpp.s
 .PHONY : src/objloader.cpp.s
+
+src/perlin.o: src/perlin.cpp.o
+.PHONY : src/perlin.o
+
+# target to build an object file
+src/perlin.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/perlin.cpp.o
+.PHONY : src/perlin.cpp.o
+
+src/perlin.i: src/perlin.cpp.i
+.PHONY : src/perlin.i
+
+# target to preprocess a source file
+src/perlin.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/perlin.cpp.i
+.PHONY : src/perlin.cpp.i
+
+src/perlin.s: src/perlin.cpp.s
+.PHONY : src/perlin.s
+
+# target to generate assembly for a file
+src/perlin.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/perlin.cpp.s
+.PHONY : src/perlin.cpp.s
 
 src/renderer.o: src/renderer.cpp.o
 .PHONY : src/renderer.o
 
 # target to build an object file
 src/renderer.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/renderer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/renderer.cpp.o
 .PHONY : src/renderer.cpp.o
 
 src/renderer.i: src/renderer.cpp.i
@@ -299,7 +323,7 @@ src/renderer.i: src/renderer.cpp.i
 
 # target to preprocess a source file
 src/renderer.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/renderer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/renderer.cpp.i
 .PHONY : src/renderer.cpp.i
 
 src/renderer.s: src/renderer.cpp.s
@@ -307,7 +331,7 @@ src/renderer.s: src/renderer.cpp.s
 
 # target to generate assembly for a file
 src/renderer.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/renderer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/renderer.cpp.s
 .PHONY : src/renderer.cpp.s
 
 src/shader.o: src/shader.cpp.o
@@ -315,7 +339,7 @@ src/shader.o: src/shader.cpp.o
 
 # target to build an object file
 src/shader.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/shader.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/shader.cpp.o
 .PHONY : src/shader.cpp.o
 
 src/shader.i: src/shader.cpp.i
@@ -323,7 +347,7 @@ src/shader.i: src/shader.cpp.i
 
 # target to preprocess a source file
 src/shader.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/shader.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/shader.cpp.i
 .PHONY : src/shader.cpp.i
 
 src/shader.s: src/shader.cpp.s
@@ -331,39 +355,15 @@ src/shader.s: src/shader.cpp.s
 
 # target to generate assembly for a file
 src/shader.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/shader.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/shader.cpp.s
 .PHONY : src/shader.cpp.s
-
-src/small_engine.o: src/small_engine.cpp.o
-.PHONY : src/small_engine.o
-
-# target to build an object file
-src/small_engine.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o
-.PHONY : src/small_engine.cpp.o
-
-src/small_engine.i: src/small_engine.cpp.i
-.PHONY : src/small_engine.i
-
-# target to preprocess a source file
-src/small_engine.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/small_engine.cpp.i
-.PHONY : src/small_engine.cpp.i
-
-src/small_engine.s: src/small_engine.cpp.s
-.PHONY : src/small_engine.s
-
-# target to generate assembly for a file
-src/small_engine.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/small_engine.cpp.s
-.PHONY : src/small_engine.cpp.s
 
 src/window.o: src/window.cpp.o
 .PHONY : src/window.o
 
 # target to build an object file
 src/window.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/window.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/window.cpp.o
 .PHONY : src/window.cpp.o
 
 src/window.i: src/window.cpp.i
@@ -371,7 +371,7 @@ src/window.i: src/window.cpp.i
 
 # target to preprocess a source file
 src/window.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/window.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/window.cpp.i
 .PHONY : src/window.cpp.i
 
 src/window.s: src/window.cpp.s
@@ -379,7 +379,7 @@ src/window.s: src/window.cpp.s
 
 # target to generate assembly for a file
 src/window.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/src/window.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/window.cpp.s
 .PHONY : src/window.cpp.s
 
 # Help Target
@@ -390,11 +390,11 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... Small_Engine"
+	@echo "... Procedural_App"
 	@echo "... glad"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
+	@echo "... app/procedural_app.o"
+	@echo "... app/procedural_app.i"
+	@echo "... app/procedural_app.s"
 	@echo "... src/camera.o"
 	@echo "... src/camera.i"
 	@echo "... src/camera.s"
@@ -410,15 +410,15 @@ help:
 	@echo "... src/objloader.o"
 	@echo "... src/objloader.i"
 	@echo "... src/objloader.s"
+	@echo "... src/perlin.o"
+	@echo "... src/perlin.i"
+	@echo "... src/perlin.s"
 	@echo "... src/renderer.o"
 	@echo "... src/renderer.i"
 	@echo "... src/renderer.s"
 	@echo "... src/shader.o"
 	@echo "... src/shader.i"
 	@echo "... src/shader.s"
-	@echo "... src/small_engine.o"
-	@echo "... src/small_engine.i"
-	@echo "... src/small_engine.s"
 	@echo "... src/window.o"
 	@echo "... src/window.i"
 	@echo "... src/window.s"

@@ -67,6 +67,12 @@ void Renderer::Draw(const Mesh& mesh, Shader& shader, const glm::mat4& model)
     mesh.Draw();
 }
 
+void Renderer::DrawSubmeshFast(const Mesh& mesh, Shader& shader, const glm::mat4& model, size_t index)
+{
+    shader.SetMat4("model",      model);
+    mesh.DrawSubmesh(index);
+}
+
 void Renderer::DrawSubmesh(const Mesh& mesh, Shader& shader, const glm::mat4& model, size_t index)
 {
     shader.Bind();

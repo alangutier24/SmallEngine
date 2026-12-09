@@ -149,7 +149,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=Small_Engine
+CMAKE_PROJECT_NAME:STATIC=Procedural_App
 
 //Value Computed by CMake
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
@@ -230,6 +230,15 @@ OPENGL_gl_LIBRARY:FILEPATH=/Applications/Xcode.app/Contents/Developer/Platforms/
 
 //OpenGL GLU library
 OPENGL_glu_LIBRARY:FILEPATH=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework
+
+//Value Computed by CMake
+Procedural_App_BINARY_DIR:STATIC=/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build
+
+//Value Computed by CMake
+Procedural_App_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+Procedural_App_SOURCE_DIR:STATIC=/Users/alangutierrezramirez/Desktop/My Games/SmallEngine
 
 //Value Computed by CMake
 Small_Engine_BINARY_DIR:STATIC=/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build

@@ -9,8 +9,11 @@
 #include "mesh.h"
 #include "material.h"
 
+#include "objloader.h"
+
 #include <memory>
 #include <vector>
+#include <cstdio>
 
 class SmallEngine
 {

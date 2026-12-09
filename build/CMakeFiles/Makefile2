@@ -63,13 +63,13 @@ CMAKE_BINARY_DIR = "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/bui
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/Small_Engine.dir/all
+all: CMakeFiles/Procedural_App.dir/all
 all: dependencies/glad/all
 all: dependencies/glm/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/Small_Engine.dir/codegen
+codegen: CMakeFiles/Procedural_App.dir/codegen
 codegen: dependencies/glad/codegen
 codegen: dependencies/glm/codegen
 .PHONY : codegen
@@ -80,7 +80,7 @@ preinstall: dependencies/glm/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/Small_Engine.dir/clean
+clean: CMakeFiles/Procedural_App.dir/clean
 clean: dependencies/glad/clean
 clean: dependencies/glm/clean
 .PHONY : clean
@@ -124,36 +124,36 @@ dependencies/glm/clean:
 .PHONY : dependencies/glm/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/Small_Engine.dir
+# Target rules for target CMakeFiles/Procedural_App.dir
 
 # All Build rule for target.
-CMakeFiles/Small_Engine.dir/all: dependencies/glad/CMakeFiles/glad.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Built target Small_Engine"
-.PHONY : CMakeFiles/Small_Engine.dir/all
+CMakeFiles/Procedural_App.dir/all: dependencies/glad/CMakeFiles/glad.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Built target Procedural_App"
+.PHONY : CMakeFiles/Procedural_App.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/Small_Engine.dir/rule: cmake_check_build_system
+CMakeFiles/Procedural_App.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 13
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Small_Engine.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Procedural_App.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 0
-.PHONY : CMakeFiles/Small_Engine.dir/rule
+.PHONY : CMakeFiles/Procedural_App.dir/rule
 
 # Convenience name for target.
-Small_Engine: CMakeFiles/Small_Engine.dir/rule
-.PHONY : Small_Engine
+Procedural_App: CMakeFiles/Procedural_App.dir/rule
+.PHONY : Procedural_App
 
 # codegen rule for target.
-CMakeFiles/Small_Engine.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Finished codegen for target Small_Engine"
-.PHONY : CMakeFiles/Small_Engine.dir/codegen
+CMakeFiles/Procedural_App.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Finished codegen for target Procedural_App"
+.PHONY : CMakeFiles/Procedural_App.dir/codegen
 
 # clean rule for target.
-CMakeFiles/Small_Engine.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Small_Engine.dir/build.make CMakeFiles/Small_Engine.dir/clean
-.PHONY : CMakeFiles/Small_Engine.dir/clean
+CMakeFiles/Procedural_App.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/clean
+.PHONY : CMakeFiles/Procedural_App.dir/clean
 
 #=============================================================================
 # Target rules for target dependencies/glad/CMakeFiles/glad.dir

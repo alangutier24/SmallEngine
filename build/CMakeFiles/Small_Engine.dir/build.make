@@ -72,24 +72,10 @@ include CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/codegen:
 .PHONY : CMakeFiles/Small_Engine.dir/codegen
 
-CMakeFiles/Small_Engine.dir/main.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
-CMakeFiles/Small_Engine.dir/main.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/main.cpp
-CMakeFiles/Small_Engine.dir/main.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Small_Engine.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/main.cpp.o -MF CMakeFiles/Small_Engine.dir/main.cpp.o.d -o CMakeFiles/Small_Engine.dir/main.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/main.cpp"
-
-CMakeFiles/Small_Engine.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Small_Engine.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/main.cpp" > CMakeFiles/Small_Engine.dir/main.cpp.i
-
-CMakeFiles/Small_Engine.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Small_Engine.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/main.cpp" -o CMakeFiles/Small_Engine.dir/main.cpp.s
-
 CMakeFiles/Small_Engine.dir/src/shader.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/shader.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/shader.cpp
 CMakeFiles/Small_Engine.dir/src/shader.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Small_Engine.dir/src/shader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Small_Engine.dir/src/shader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/shader.cpp.o -MF CMakeFiles/Small_Engine.dir/src/shader.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/shader.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/shader.cpp"
 
 CMakeFiles/Small_Engine.dir/src/shader.cpp.i: cmake_force
@@ -103,7 +89,7 @@ CMakeFiles/Small_Engine.dir/src/shader.cpp.s: cmake_force
 CMakeFiles/Small_Engine.dir/src/mesh.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/mesh.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/mesh.cpp
 CMakeFiles/Small_Engine.dir/src/mesh.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Small_Engine.dir/src/mesh.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Small_Engine.dir/src/mesh.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/mesh.cpp.o -MF CMakeFiles/Small_Engine.dir/src/mesh.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/mesh.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/mesh.cpp"
 
 CMakeFiles/Small_Engine.dir/src/mesh.cpp.i: cmake_force
@@ -117,7 +103,7 @@ CMakeFiles/Small_Engine.dir/src/mesh.cpp.s: cmake_force
 CMakeFiles/Small_Engine.dir/src/window.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/window.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/window.cpp
 CMakeFiles/Small_Engine.dir/src/window.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Small_Engine.dir/src/window.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Small_Engine.dir/src/window.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/window.cpp.o -MF CMakeFiles/Small_Engine.dir/src/window.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/window.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/window.cpp"
 
 CMakeFiles/Small_Engine.dir/src/window.cpp.i: cmake_force
@@ -131,7 +117,7 @@ CMakeFiles/Small_Engine.dir/src/window.cpp.s: cmake_force
 CMakeFiles/Small_Engine.dir/src/renderer.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/renderer.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/renderer.cpp
 CMakeFiles/Small_Engine.dir/src/renderer.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Small_Engine.dir/src/renderer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Small_Engine.dir/src/renderer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/renderer.cpp.o -MF CMakeFiles/Small_Engine.dir/src/renderer.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/renderer.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/renderer.cpp"
 
 CMakeFiles/Small_Engine.dir/src/renderer.cpp.i: cmake_force
@@ -142,24 +128,24 @@ CMakeFiles/Small_Engine.dir/src/renderer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Small_Engine.dir/src/renderer.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/renderer.cpp" -o CMakeFiles/Small_Engine.dir/src/renderer.cpp.s
 
-CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
-CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/small_engine.cpp
-CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o -MF CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/small_engine.cpp"
+CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
+CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/app/procedural_app.cpp
+CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o -MF CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o.d -o CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/app/procedural_app.cpp"
 
-CMakeFiles/Small_Engine.dir/src/small_engine.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Small_Engine.dir/src/small_engine.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/small_engine.cpp" > CMakeFiles/Small_Engine.dir/src/small_engine.cpp.i
+CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/app/procedural_app.cpp" > CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.i
 
-CMakeFiles/Small_Engine.dir/src/small_engine.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Small_Engine.dir/src/small_engine.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/small_engine.cpp" -o CMakeFiles/Small_Engine.dir/src/small_engine.cpp.s
+CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/app/procedural_app.cpp" -o CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.s
 
 CMakeFiles/Small_Engine.dir/src/camera.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/camera.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/camera.cpp
 CMakeFiles/Small_Engine.dir/src/camera.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Small_Engine.dir/src/camera.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Small_Engine.dir/src/camera.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/camera.cpp.o -MF CMakeFiles/Small_Engine.dir/src/camera.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/camera.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/camera.cpp"
 
 CMakeFiles/Small_Engine.dir/src/camera.cpp.i: cmake_force
@@ -173,7 +159,7 @@ CMakeFiles/Small_Engine.dir/src/camera.cpp.s: cmake_force
 CMakeFiles/Small_Engine.dir/src/material.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/material.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/material.cpp
 CMakeFiles/Small_Engine.dir/src/material.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Small_Engine.dir/src/material.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Small_Engine.dir/src/material.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/material.cpp.o -MF CMakeFiles/Small_Engine.dir/src/material.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/material.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/material.cpp"
 
 CMakeFiles/Small_Engine.dir/src/material.cpp.i: cmake_force
@@ -187,7 +173,7 @@ CMakeFiles/Small_Engine.dir/src/material.cpp.s: cmake_force
 CMakeFiles/Small_Engine.dir/src/input.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/input.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/input.cpp
 CMakeFiles/Small_Engine.dir/src/input.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Small_Engine.dir/src/input.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Small_Engine.dir/src/input.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/input.cpp.o -MF CMakeFiles/Small_Engine.dir/src/input.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/input.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/input.cpp"
 
 CMakeFiles/Small_Engine.dir/src/input.cpp.i: cmake_force
@@ -201,7 +187,7 @@ CMakeFiles/Small_Engine.dir/src/input.cpp.s: cmake_force
 CMakeFiles/Small_Engine.dir/src/objloader.cpp.o: CMakeFiles/Small_Engine.dir/flags.make
 CMakeFiles/Small_Engine.dir/src/objloader.cpp.o: /Users/alangutierrezramirez/Desktop/My\ Games/SmallEngine/src/objloader.cpp
 CMakeFiles/Small_Engine.dir/src/objloader.cpp.o: CMakeFiles/Small_Engine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/Small_Engine.dir/src/objloader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Small_Engine.dir/src/objloader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Small_Engine.dir/src/objloader.cpp.o -MF CMakeFiles/Small_Engine.dir/src/objloader.cpp.o.d -o CMakeFiles/Small_Engine.dir/src/objloader.cpp.o -c "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/objloader.cpp"
 
 CMakeFiles/Small_Engine.dir/src/objloader.cpp.i: cmake_force
@@ -214,12 +200,11 @@ CMakeFiles/Small_Engine.dir/src/objloader.cpp.s: cmake_force
 
 # Object files for target Small_Engine
 Small_Engine_OBJECTS = \
-"CMakeFiles/Small_Engine.dir/main.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/shader.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/mesh.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/window.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/renderer.cpp.o" \
-"CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o" \
+"CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/camera.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/material.cpp.o" \
 "CMakeFiles/Small_Engine.dir/src/input.cpp.o" \
@@ -228,12 +213,11 @@ Small_Engine_OBJECTS = \
 # External object files for target Small_Engine
 Small_Engine_EXTERNAL_OBJECTS =
 
-Small_Engine: CMakeFiles/Small_Engine.dir/main.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/shader.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/mesh.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/window.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/renderer.cpp.o
-Small_Engine: CMakeFiles/Small_Engine.dir/src/small_engine.cpp.o
+Small_Engine: CMakeFiles/Small_Engine.dir/app/procedural_app.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/camera.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/material.cpp.o
 Small_Engine: CMakeFiles/Small_Engine.dir/src/input.cpp.o
@@ -243,7 +227,7 @@ Small_Engine: /opt/homebrew/lib/libglfw.3.5.dylib
 Small_Engine: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework
 Small_Engine: dependencies/glad/libglad.a
 Small_Engine: CMakeFiles/Small_Engine.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable Small_Engine"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable Small_Engine"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Small_Engine.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

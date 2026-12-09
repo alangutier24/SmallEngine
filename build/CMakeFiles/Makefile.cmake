@@ -74,6 +74,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/Small_Engine.dir/DependInfo.cmake"
+  "CMakeFiles/Procedural_App.dir/DependInfo.cmake"
   "dependencies/glad/CMakeFiles/glad.dir/DependInfo.cmake"
   )
