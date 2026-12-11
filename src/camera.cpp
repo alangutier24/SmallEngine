@@ -35,7 +35,7 @@ void Camera::Move(const glm::vec3& localDir, float deltaTime)
     flat = glm::normalize(flat);
     position += flat   * localDir.z * speed * deltaTime;
     position += right   * localDir.x * speed * deltaTime;
-    //position += worldUp * localDir.y * speed * deltaTime;
+    position += worldUp * localDir.y * speed * deltaTime;
 }
 
 glm::mat4 Camera::GetViewMatrix() const

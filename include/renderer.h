@@ -34,6 +34,9 @@ public:
     const glm::mat4& GetView()       const { return view; }
     const glm::mat4& GetProjection() const { return projection; }
 
+    // Textura 3D (R32F, 128^3) con la densidad de nube bakeada en Init().
+    unsigned int GetDensityTexture() const { return densityTex; }
+
 private:
     void UpdateViewport();
 
@@ -46,6 +49,8 @@ private:
 
     int lastWidth  = 0;
     int lastHeight = 0;
+
+    unsigned int densityTex = 0;
 
     float clearColor[4] = { 0.1f, 0.1f, 0.15f, 1.0f };
 };

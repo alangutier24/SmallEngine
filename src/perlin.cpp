@@ -2,11 +2,9 @@
 #include "glm/glm.hpp"
 #include <cmath>
 
-PerlinNoise::PerlinNoise(int windowWidth, int windowHeight)
+PerlinNoise::PerlinNoise(const unsigned int size, const unsigned int windowWidth, const unsigned int windowHeight)
 {
     pixels = new glm::int8[windowWidth * windowHeight * 4];
-    
-    const int GRID_SIZE = 400;
  
     for (int x = 0; x < windowWidth; x++)
     {
@@ -22,7 +20,7 @@ PerlinNoise::PerlinNoise(int windowWidth, int windowHeight)
  
             for (int i = 0; i < 12; i++)
             {
-                val += Perlin(x * freq / GRID_SIZE, y * freq / GRID_SIZE) * amp;
+                val += Perlin(x * freq / size, y * freq / size) * amp;
  
                 freq *= 2;
                 amp /= 2;

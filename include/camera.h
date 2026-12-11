@@ -21,9 +21,9 @@ public:
 public:
     float speed       = 15.0f;
     float sensitivity = 0.25f;
-    float fov         = 45.0f;
+    float fov         = 35.0f;
     float nearPlane   = 0.1f;
-    float farPlane    = 250.0f;
+    float farPlane    = 500.0f;
 
 private:
     void UpdateVectors();

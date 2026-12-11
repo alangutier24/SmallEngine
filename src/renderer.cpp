@@ -406,7 +406,6 @@ void Renderer::Init()
         data[(size_t(z) * res + y) * res + x] = density(pos, 0.0f);
     }
 
-    GLuint densityTex;
     glGenTextures(1, &densityTex);
     glBindTexture(GL_TEXTURE_3D, densityTex);
     glTexImage3D(GL_TEXTURE_3D, 0, GL_R32F, res, res, res, 0,

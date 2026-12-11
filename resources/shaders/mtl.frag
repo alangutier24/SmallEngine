@@ -10,6 +10,9 @@ uniform vec3  uKe;
 uniform float ud;
 uniform int   uIllum;
 
+uniform vec3 uSunDir;
+uniform vec3 uSunColor;
+
 uniform vec3 uIa;
 
 void main() {
@@ -22,6 +25,11 @@ void main() {
         vec3 amb = uKa;
         color += amb * uIa;
     }
+
+    vec3  N    = normalize(vNormal);
+    float diff = max(dot(N, normalize(uSunDir)), 0.0);
+    vec3 luz = uSunColor * diff;
+    color += uKd * luz;
 
     FragColor = vec4(color, ud);
     

@@ -7,7 +7,7 @@
 class PerlinNoise
 {
     public:
-        PerlinNoise(int windowWidth, int windowHeight);
+        PerlinNoise(const unsigned int size, const unsigned int windowWidth, const unsigned int windowHeight);
         ~PerlinNoise();
 
     public:
