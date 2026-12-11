@@ -1,6 +1,6 @@
 #include "shader.h"
 
-#include <OpenGL/gl3.h>
+#include <glad/gl.h>
 #include <fstream>
 #include <sstream>
 #include <cstdio>

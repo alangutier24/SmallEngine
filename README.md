@@ -82,6 +82,13 @@ cmake --build build
 ./build/Small_Engine
 ```
 
+```powershell
+# Windows (Visual Studio 2022) — GLFW 3.4 is downloaded automatically by CMake
+cmake -S . -B build-win -G "Visual Studio 17 2022" -A x64
+cmake --build build-win --config Release
+.\build-win\Release\Procedural_App.exe
+```
+
 **Controls:** `WASD` move · `Q` / `E` down / up · Mouse look · `Esc` toggle cursor
 
 ## Roadmap

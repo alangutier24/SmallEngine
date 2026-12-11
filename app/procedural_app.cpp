@@ -32,6 +32,7 @@
 // Para cubrir toda la imagen: TERRAIN_N * PIXEL_STEP == WORLD_WIDTH.
 #define TERRAIN_N  500
 #define PIXEL_STEP 1
+#define TERRAIN_Y_OFFSET 200.0f   // cuanto se baja el terreno; el shader lo suma de vuelta
 
 class ProceduralApp
 {
@@ -124,6 +125,7 @@ private:
 
     std::unique_ptr<Mesh> terrain;
     Material terrainMaterial;
+    std::unique_ptr<Shader> terrainShader;
 
     std::unique_ptr<LoadedModel> exterio_model;
 
@@ -192,6 +194,15 @@ bool ProceduralApp::LoadResources()
                                             RESOURCE_DIR "/shaders/mtl.frag");
 
     if (!meshShader->IsValid())
+    {
+        std::fprintf(stderr, "SmallEngine: shaders invalidos\n");
+        return false;
+    }
+
+    terrainShader   = std::make_unique<Shader>(RESOURCE_DIR "/shaders/mtl_terrain.vert",
+                                        RESOURCE_DIR "/shaders/mtl_terrain.frag");
+
+    if (!terrainShader->IsValid())
     {
         std::fprintf(stderr, "SmallEngine: shaders invalidos\n");
         return false;
@@ -333,9 +344,9 @@ void ProceduralApp::CreateMap()
     std::uniform_int_distribution<size_t> pickWinterModel(0, winter_pool.size() - 1);
     std::uniform_int_distribution<size_t> pickDeadModel(0, dead_pool.size() - 1);
 
-    for (int y = 0; y < WORLD_DEPTH; y += STEP)
+    for (int y = 0; y < TERRAIN_N; y += STEP)
     {
-        for (int x = 0; x < WORLD_WIDTH; x += STEP)
+        for (int x = 0; x < TERRAIN_N; x += STEP)
         {
             // Indice de PIXEL: para decidir que tipo de arbol va aqui (4 bytes por pixel, leemos R).
             const int pixelIndex = (y * WORLD_WIDTH + x) * 4;
@@ -345,6 +356,10 @@ void ProceduralApp::CreateMap()
             // vertice (i, j) -> pixel (i * PIXEL_STEP, j * PIXEL_STEP), asi que pixel (x, y) -> vertice (x / PIXEL_STEP, y / PIXEL_STEP).
             const int i = std::min(x / PIXEL_STEP, TERRAIN_N);
             const int j = std::min(y / PIXEL_STEP, TERRAIN_N);
+            if(i >= TERRAIN_N)
+                continue;
+            if(j >= TERRAIN_N)
+                continue;
             const int vertexIndex = i * (TERRAIN_N + 1) + j;
 
             if (pixel_x < 120)
@@ -353,12 +368,12 @@ void ProceduralApp::CreateMap()
 
                 fillPool(summer_pool, pickSummerModel, rng, vertexIndex);
             }
-            if (pixel_x > 150 && pixel_x < 175)
+            if (pixel_x > 130 && pixel_x < 175)
             {
                 if(fall_pool.empty())continue;
                 fillPool(fall_pool, pickFallModel, rng, vertexIndex);
             }
-           if (pixel_x > 200 && pixel_x < 225)
+           if (pixel_x > 185 && pixel_x < 215)
             {
                 if(winter_pool.empty())continue;;
                 fillPool(winter_pool, pickWinterModel, rng, vertexIndex);
@@ -404,7 +419,7 @@ void ProceduralApp::CreateTerrain()
             unsigned char valor = static_cast<unsigned char>(perlin->pixels[index]);
             float y = (valor / 255.0f) * alturaMax;
 
-            terrain_vertex.push_back({{x, y - 200.0f, z}, {0, 1, 0}, {(float)i / N, (float)j / N}});
+            terrain_vertex.push_back({{x, y - TERRAIN_Y_OFFSET, z}, {0, 1, 0}, {(float)i / N, (float)j / N}});
         }
     }
 
@@ -561,9 +576,14 @@ void ProceduralApp::DrawClouds()
 
 void ProceduralApp::DrawTerrain()
 {
-    terrainMaterial.Apply(*meshShader);
-    glm::mat4 transform = glm::translate( glm::mat4(1.0f), glm::vec3(0.0f, 0.0f, 0.0f ));
-    renderer.Draw(*terrain, *meshShader, transform);
+    // UN solo draw call: la altura de cada vertice ya va en aPos.y,
+    // el shader la pasa al fragment shader (vHeight) y ahi se elige el color.
+    terrainShader->Bind();   // Bind ANTES de mandar uniforms: glUniform escribe en el programa activo
+    terrainShader->SetFloat("uHeightOffset", TERRAIN_Y_OFFSET);
+    terrainShader->SetVec3("uSunDir",   sunDir);
+    terrainShader->SetVec3("uSunColor", glm::vec3(0.25f, 0.25f, 0.25f));
+    terrainMaterial.Apply(*terrainShader);
+    renderer.Draw(*terrain, *terrainShader, glm::mat4(1.0f));
 }
 
 void ProceduralApp::DrawModel(const LoadedModel& model, const glm::mat4& transform)
@@ -589,7 +609,7 @@ int visibleTrees = 0;
 float aspect = (float)WIDTH/ (float)HEIGHT;
 const int LOD2_DIST = 175;
 const int LOD1_DIST = 75;
-float fovRad = glm::radians(75.0f)/2;
+float fovRad = glm::radians(35.0f)/2;
 float halfH  = glm::atan(glm::tan(fovRad) * aspect);
 float limite = halfH;
 float cosLim = cos(limite);
@@ -761,6 +781,10 @@ void ProceduralApp::Render()
     
     renderer.BeginFrame(camera);
 
+    // Terreno primero: renderer.Draw deja bindeado terrainShader...
+    DrawTerrain();
+
+    // ...asi que hay que volver a bindear meshShader, porque DrawSubmeshFast NO hace Bind.
     meshShader->Bind();
     
     glm::mat4 view = renderer.GetView();
@@ -771,8 +795,6 @@ void ProceduralApp::Render()
     meshShader->SetVec3("uSunDir", sunDir);
     meshShader->SetVec3("uSunColor", glm::vec3(0.25f, 0.25f, 0.25f));
 
-    //const Material defaultMaterial
-    DrawTerrain();
     DrawBatch(camera);
 
     DrawSkybox();

@@ -1,7 +1,7 @@
 #include "material.h"
 #include "shader.h"
 
-#include <OpenGL/gl3.h>
+#include <glad/gl.h>
 
 void Material::Apply(Shader& shader) const
 {
