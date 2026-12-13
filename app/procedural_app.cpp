@@ -8,6 +8,7 @@
 #include "material.h"
 #include "objloader.h"
 #include "perlin.h"
+#include "debug_window.h"
 #include <glad/gl.h>
 #include <memory>
 #include <string>
@@ -57,6 +58,7 @@ private:
     Input    input;
     Renderer renderer;
     Camera   camera;
+    DebugWindow debug_window;
 
     std::unique_ptr<Shader> meshShader;
     struct Tree
@@ -177,7 +179,8 @@ ProceduralApp::ProceduralApp(int width, int height, const char* title)
     : window(width, height, title),
       input(window),
       renderer(window),
-      camera(glm::vec3(0.0f, 0.0f, 0.0f))
+      camera(glm::vec3(0.0f, 0.0f, 0.0f)),
+      debug_window(window)
 {
     renderer.Init();
     renderer.SetClearColor(0.05f, 0.06f, 0.09f);
@@ -280,7 +283,6 @@ bool ProceduralApp::LoadResources()
     LoadTestResources();
     transform_test = glm::translate(transform_test, glm::vec3(10.0f, -9.0f, -10.0f));
 
-
     return true;
 }
 
@@ -362,23 +364,23 @@ void ProceduralApp::CreateMap()
                 continue;
             const int vertexIndex = i * (TERRAIN_N + 1) + j;
 
-            if (pixel_x < 120)
+            if (pixel_x < 125)
             {
                 if(summer_pool.empty())continue;
 
                 fillPool(summer_pool, pickSummerModel, rng, vertexIndex);
             }
-            if (pixel_x > 130 && pixel_x < 175)
+            if (pixel_x > 128 && pixel_x < 172)
             {
                 if(fall_pool.empty())continue;
                 fillPool(fall_pool, pickFallModel, rng, vertexIndex);
             }
-           if (pixel_x > 185 && pixel_x < 215)
+           if (pixel_x > 175 && pixel_x < 215)
             {
                 if(winter_pool.empty())continue;;
                 fillPool(winter_pool, pickWinterModel, rng, vertexIndex);
             }
-            if (pixel_x > 225)
+            if (pixel_x > 220)
             {
                 if(dead_pool.empty())continue;;
                 fillPool(dead_pool, pickDeadModel, rng, vertexIndex);
@@ -780,7 +782,7 @@ void ProceduralApp::Render()
 {
     
     renderer.BeginFrame(camera);
-
+    debug_window.BeginFrame();
     // Terreno primero: renderer.Draw deja bindeado terrainShader...
     DrawTerrain();
 
@@ -800,6 +802,7 @@ void ProceduralApp::Render()
     DrawSkybox();
     DrawClouds();   // despues del cielo: son transparentes y se mezclan encima
 
+    debug_window.EndFrame();
     renderer.EndFrame();
 }
 

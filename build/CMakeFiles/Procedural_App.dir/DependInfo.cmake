@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/app/procedural_app.cpp" "CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.o" "gcc" "CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.o.d"
   "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/camera.cpp" "CMakeFiles/Procedural_App.dir/src/camera.cpp.o" "gcc" "CMakeFiles/Procedural_App.dir/src/camera.cpp.o.d"
+  "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/debug_window.cpp" "CMakeFiles/Procedural_App.dir/src/debug_window.cpp.o" "gcc" "CMakeFiles/Procedural_App.dir/src/debug_window.cpp.o.d"
   "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/input.cpp" "CMakeFiles/Procedural_App.dir/src/input.cpp.o" "gcc" "CMakeFiles/Procedural_App.dir/src/input.cpp.o.d"
   "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/material.cpp" "CMakeFiles/Procedural_App.dir/src/material.cpp.o" "gcc" "CMakeFiles/Procedural_App.dir/src/material.cpp.o.d"
   "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/src/mesh.cpp" "CMakeFiles/Procedural_App.dir/src/mesh.cpp.o" "gcc" "CMakeFiles/Procedural_App.dir/src/mesh.cpp.o.d"

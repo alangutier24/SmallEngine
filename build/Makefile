@@ -143,6 +143,19 @@ ufbx/fast:
 .PHONY : ufbx/fast
 
 #=============================================================================
+# Target rules for targets named imgui
+
+# Build rule for target.
+imgui: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 imgui
+.PHONY : imgui
+
+# fast build rule for target.
+imgui/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/build
+.PHONY : imgui/fast
+
+#=============================================================================
 # Target rules for targets named glad
 
 # Build rule for target.
@@ -203,6 +216,174 @@ dependencies/fbx/ufbx.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/dependencies/fbx/ufbx.c.s
 .PHONY : dependencies/fbx/ufbx.c.s
 
+dependencies/imgui/backends/imgui_impl_glfw.o: dependencies/imgui/backends/imgui_impl_glfw.cpp.o
+.PHONY : dependencies/imgui/backends/imgui_impl_glfw.o
+
+# target to build an object file
+dependencies/imgui/backends/imgui_impl_glfw.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/backends/imgui_impl_glfw.cpp.o
+.PHONY : dependencies/imgui/backends/imgui_impl_glfw.cpp.o
+
+dependencies/imgui/backends/imgui_impl_glfw.i: dependencies/imgui/backends/imgui_impl_glfw.cpp.i
+.PHONY : dependencies/imgui/backends/imgui_impl_glfw.i
+
+# target to preprocess a source file
+dependencies/imgui/backends/imgui_impl_glfw.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/backends/imgui_impl_glfw.cpp.i
+.PHONY : dependencies/imgui/backends/imgui_impl_glfw.cpp.i
+
+dependencies/imgui/backends/imgui_impl_glfw.s: dependencies/imgui/backends/imgui_impl_glfw.cpp.s
+.PHONY : dependencies/imgui/backends/imgui_impl_glfw.s
+
+# target to generate assembly for a file
+dependencies/imgui/backends/imgui_impl_glfw.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/backends/imgui_impl_glfw.cpp.s
+.PHONY : dependencies/imgui/backends/imgui_impl_glfw.cpp.s
+
+dependencies/imgui/backends/imgui_impl_opengl3.o: dependencies/imgui/backends/imgui_impl_opengl3.cpp.o
+.PHONY : dependencies/imgui/backends/imgui_impl_opengl3.o
+
+# target to build an object file
+dependencies/imgui/backends/imgui_impl_opengl3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/backends/imgui_impl_opengl3.cpp.o
+.PHONY : dependencies/imgui/backends/imgui_impl_opengl3.cpp.o
+
+dependencies/imgui/backends/imgui_impl_opengl3.i: dependencies/imgui/backends/imgui_impl_opengl3.cpp.i
+.PHONY : dependencies/imgui/backends/imgui_impl_opengl3.i
+
+# target to preprocess a source file
+dependencies/imgui/backends/imgui_impl_opengl3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/backends/imgui_impl_opengl3.cpp.i
+.PHONY : dependencies/imgui/backends/imgui_impl_opengl3.cpp.i
+
+dependencies/imgui/backends/imgui_impl_opengl3.s: dependencies/imgui/backends/imgui_impl_opengl3.cpp.s
+.PHONY : dependencies/imgui/backends/imgui_impl_opengl3.s
+
+# target to generate assembly for a file
+dependencies/imgui/backends/imgui_impl_opengl3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/backends/imgui_impl_opengl3.cpp.s
+.PHONY : dependencies/imgui/backends/imgui_impl_opengl3.cpp.s
+
+dependencies/imgui/imgui.o: dependencies/imgui/imgui.cpp.o
+.PHONY : dependencies/imgui/imgui.o
+
+# target to build an object file
+dependencies/imgui/imgui.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui.cpp.o
+.PHONY : dependencies/imgui/imgui.cpp.o
+
+dependencies/imgui/imgui.i: dependencies/imgui/imgui.cpp.i
+.PHONY : dependencies/imgui/imgui.i
+
+# target to preprocess a source file
+dependencies/imgui/imgui.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui.cpp.i
+.PHONY : dependencies/imgui/imgui.cpp.i
+
+dependencies/imgui/imgui.s: dependencies/imgui/imgui.cpp.s
+.PHONY : dependencies/imgui/imgui.s
+
+# target to generate assembly for a file
+dependencies/imgui/imgui.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui.cpp.s
+.PHONY : dependencies/imgui/imgui.cpp.s
+
+dependencies/imgui/imgui_demo.o: dependencies/imgui/imgui_demo.cpp.o
+.PHONY : dependencies/imgui/imgui_demo.o
+
+# target to build an object file
+dependencies/imgui/imgui_demo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_demo.cpp.o
+.PHONY : dependencies/imgui/imgui_demo.cpp.o
+
+dependencies/imgui/imgui_demo.i: dependencies/imgui/imgui_demo.cpp.i
+.PHONY : dependencies/imgui/imgui_demo.i
+
+# target to preprocess a source file
+dependencies/imgui/imgui_demo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_demo.cpp.i
+.PHONY : dependencies/imgui/imgui_demo.cpp.i
+
+dependencies/imgui/imgui_demo.s: dependencies/imgui/imgui_demo.cpp.s
+.PHONY : dependencies/imgui/imgui_demo.s
+
+# target to generate assembly for a file
+dependencies/imgui/imgui_demo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_demo.cpp.s
+.PHONY : dependencies/imgui/imgui_demo.cpp.s
+
+dependencies/imgui/imgui_draw.o: dependencies/imgui/imgui_draw.cpp.o
+.PHONY : dependencies/imgui/imgui_draw.o
+
+# target to build an object file
+dependencies/imgui/imgui_draw.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_draw.cpp.o
+.PHONY : dependencies/imgui/imgui_draw.cpp.o
+
+dependencies/imgui/imgui_draw.i: dependencies/imgui/imgui_draw.cpp.i
+.PHONY : dependencies/imgui/imgui_draw.i
+
+# target to preprocess a source file
+dependencies/imgui/imgui_draw.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_draw.cpp.i
+.PHONY : dependencies/imgui/imgui_draw.cpp.i
+
+dependencies/imgui/imgui_draw.s: dependencies/imgui/imgui_draw.cpp.s
+.PHONY : dependencies/imgui/imgui_draw.s
+
+# target to generate assembly for a file
+dependencies/imgui/imgui_draw.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_draw.cpp.s
+.PHONY : dependencies/imgui/imgui_draw.cpp.s
+
+dependencies/imgui/imgui_tables.o: dependencies/imgui/imgui_tables.cpp.o
+.PHONY : dependencies/imgui/imgui_tables.o
+
+# target to build an object file
+dependencies/imgui/imgui_tables.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_tables.cpp.o
+.PHONY : dependencies/imgui/imgui_tables.cpp.o
+
+dependencies/imgui/imgui_tables.i: dependencies/imgui/imgui_tables.cpp.i
+.PHONY : dependencies/imgui/imgui_tables.i
+
+# target to preprocess a source file
+dependencies/imgui/imgui_tables.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_tables.cpp.i
+.PHONY : dependencies/imgui/imgui_tables.cpp.i
+
+dependencies/imgui/imgui_tables.s: dependencies/imgui/imgui_tables.cpp.s
+.PHONY : dependencies/imgui/imgui_tables.s
+
+# target to generate assembly for a file
+dependencies/imgui/imgui_tables.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_tables.cpp.s
+.PHONY : dependencies/imgui/imgui_tables.cpp.s
+
+dependencies/imgui/imgui_widgets.o: dependencies/imgui/imgui_widgets.cpp.o
+.PHONY : dependencies/imgui/imgui_widgets.o
+
+# target to build an object file
+dependencies/imgui/imgui_widgets.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_widgets.cpp.o
+.PHONY : dependencies/imgui/imgui_widgets.cpp.o
+
+dependencies/imgui/imgui_widgets.i: dependencies/imgui/imgui_widgets.cpp.i
+.PHONY : dependencies/imgui/imgui_widgets.i
+
+# target to preprocess a source file
+dependencies/imgui/imgui_widgets.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_widgets.cpp.i
+.PHONY : dependencies/imgui/imgui_widgets.cpp.i
+
+dependencies/imgui/imgui_widgets.s: dependencies/imgui/imgui_widgets.cpp.s
+.PHONY : dependencies/imgui/imgui_widgets.s
+
+# target to generate assembly for a file
+dependencies/imgui/imgui_widgets.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/dependencies/imgui/imgui_widgets.cpp.s
+.PHONY : dependencies/imgui/imgui_widgets.cpp.s
+
 src/camera.o: src/camera.cpp.o
 .PHONY : src/camera.o
 
@@ -226,6 +407,30 @@ src/camera.s: src/camera.cpp.s
 src/camera.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/camera.cpp.s
 .PHONY : src/camera.cpp.s
+
+src/debug_window.o: src/debug_window.cpp.o
+.PHONY : src/debug_window.o
+
+# target to build an object file
+src/debug_window.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/debug_window.cpp.o
+.PHONY : src/debug_window.cpp.o
+
+src/debug_window.i: src/debug_window.cpp.i
+.PHONY : src/debug_window.i
+
+# target to preprocess a source file
+src/debug_window.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/debug_window.cpp.i
+.PHONY : src/debug_window.cpp.i
+
+src/debug_window.s: src/debug_window.cpp.s
+.PHONY : src/debug_window.s
+
+# target to generate assembly for a file
+src/debug_window.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/src/debug_window.cpp.s
+.PHONY : src/debug_window.cpp.s
 
 src/input.o: src/input.cpp.o
 .PHONY : src/input.o
@@ -429,6 +634,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... Procedural_App"
 	@echo "... glad"
+	@echo "... imgui"
 	@echo "... ufbx"
 	@echo "... app/procedural_app.o"
 	@echo "... app/procedural_app.i"
@@ -436,9 +642,33 @@ help:
 	@echo "... dependencies/fbx/ufbx.o"
 	@echo "... dependencies/fbx/ufbx.i"
 	@echo "... dependencies/fbx/ufbx.s"
+	@echo "... dependencies/imgui/backends/imgui_impl_glfw.o"
+	@echo "... dependencies/imgui/backends/imgui_impl_glfw.i"
+	@echo "... dependencies/imgui/backends/imgui_impl_glfw.s"
+	@echo "... dependencies/imgui/backends/imgui_impl_opengl3.o"
+	@echo "... dependencies/imgui/backends/imgui_impl_opengl3.i"
+	@echo "... dependencies/imgui/backends/imgui_impl_opengl3.s"
+	@echo "... dependencies/imgui/imgui.o"
+	@echo "... dependencies/imgui/imgui.i"
+	@echo "... dependencies/imgui/imgui.s"
+	@echo "... dependencies/imgui/imgui_demo.o"
+	@echo "... dependencies/imgui/imgui_demo.i"
+	@echo "... dependencies/imgui/imgui_demo.s"
+	@echo "... dependencies/imgui/imgui_draw.o"
+	@echo "... dependencies/imgui/imgui_draw.i"
+	@echo "... dependencies/imgui/imgui_draw.s"
+	@echo "... dependencies/imgui/imgui_tables.o"
+	@echo "... dependencies/imgui/imgui_tables.i"
+	@echo "... dependencies/imgui/imgui_tables.s"
+	@echo "... dependencies/imgui/imgui_widgets.o"
+	@echo "... dependencies/imgui/imgui_widgets.i"
+	@echo "... dependencies/imgui/imgui_widgets.s"
 	@echo "... src/camera.o"
 	@echo "... src/camera.i"
 	@echo "... src/camera.s"
+	@echo "... src/debug_window.o"
+	@echo "... src/debug_window.i"
+	@echo "... src/debug_window.s"
 	@echo "... src/input.o"
 	@echo "... src/input.i"
 	@echo "... src/input.s"

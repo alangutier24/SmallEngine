@@ -79,6 +79,21 @@ add_subdirectory(dependencies/glm)
 
 target_link_libraries(Procedural_App PRIVATE glm)
 
+add_library(imgui STATIC dependencies/imgui/imgui.cpp 
+dependencies/imgui/imgui_draw.cpp 
+dependencies/imgui/imgui_tables.cpp 
+dependencies/imgui/imgui_widgets.cpp 
+dependencies/imgui/imgui_demo.cpp
+dependencies/imgui/backends/imgui_impl_glfw.cpp
+dependencies/imgui/backends/imgui_impl_opengl3.cpp)
+
+target_include_directories(imgui PUBLIC dependencies/imgui)
+target_include_directories(imgui PUBLIC dependencies/imgui/backends)
+
+target_link_libraries(imgui PUBLIC glfw)
+
+target_link_libraries(Procedural_App PRIVATE imgui)
+
 target_sources(Procedural_App
     PRIVATE
         src/shader.cpp
@@ -91,6 +106,7 @@ target_sources(Procedural_App
         src/input.cpp
         src/objloader.cpp
         src/perlin.cpp
+        src/debug_window.cpp
 
     PUBLIC
         FILE_SET HEADERS
@@ -110,4 +126,5 @@ target_sources(Procedural_App
             include/input.h
             include/objloader.h
             include/perlin.h
+            include/debug_window.h
 )

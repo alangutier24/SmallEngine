@@ -3,6 +3,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Procedural_App.dir/app/procedural_app.cpp.o.d"
   "CMakeFiles/Procedural_App.dir/src/camera.cpp.o"
   "CMakeFiles/Procedural_App.dir/src/camera.cpp.o.d"
+  "CMakeFiles/Procedural_App.dir/src/debug_window.cpp.o"
+  "CMakeFiles/Procedural_App.dir/src/debug_window.cpp.o.d"
   "CMakeFiles/Procedural_App.dir/src/input.cpp.o"
   "CMakeFiles/Procedural_App.dir/src/input.cpp.o.d"
   "CMakeFiles/Procedural_App.dir/src/material.cpp.o"

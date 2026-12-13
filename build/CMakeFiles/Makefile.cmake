@@ -76,5 +76,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/Procedural_App.dir/DependInfo.cmake"
   "CMakeFiles/ufbx.dir/DependInfo.cmake"
+  "CMakeFiles/imgui.dir/DependInfo.cmake"
   "dependencies/glad/CMakeFiles/glad.dir/DependInfo.cmake"
   )

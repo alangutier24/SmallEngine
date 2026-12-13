@@ -65,6 +65,7 @@ CMAKE_BINARY_DIR = "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/bui
 # The main recursive "all" target.
 all: CMakeFiles/Procedural_App.dir/all
 all: CMakeFiles/ufbx.dir/all
+all: CMakeFiles/imgui.dir/all
 all: dependencies/glad/all
 all: dependencies/glm/all
 .PHONY : all
@@ -72,6 +73,7 @@ all: dependencies/glm/all
 # The main recursive "codegen" target.
 codegen: CMakeFiles/Procedural_App.dir/codegen
 codegen: CMakeFiles/ufbx.dir/codegen
+codegen: CMakeFiles/imgui.dir/codegen
 codegen: dependencies/glad/codegen
 codegen: dependencies/glm/codegen
 .PHONY : codegen
@@ -84,6 +86,7 @@ preinstall: dependencies/glm/preinstall
 # The main recursive "clean" target.
 clean: CMakeFiles/Procedural_App.dir/clean
 clean: CMakeFiles/ufbx.dir/clean
+clean: CMakeFiles/imgui.dir/clean
 clean: dependencies/glad/clean
 clean: dependencies/glm/clean
 .PHONY : clean
@@ -131,15 +134,16 @@ dependencies/glm/clean:
 
 # All Build rule for target.
 CMakeFiles/Procedural_App.dir/all: CMakeFiles/ufbx.dir/all
+CMakeFiles/Procedural_App.dir/all: CMakeFiles/imgui.dir/all
 CMakeFiles/Procedural_App.dir/all: dependencies/glad/CMakeFiles/glad.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Built target Procedural_App"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11,12 "Built target Procedural_App"
 .PHONY : CMakeFiles/Procedural_App.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Procedural_App.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 15
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 24
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Procedural_App.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 0
 .PHONY : CMakeFiles/Procedural_App.dir/rule
@@ -151,7 +155,7 @@ Procedural_App: CMakeFiles/Procedural_App.dir/rule
 # codegen rule for target.
 CMakeFiles/Procedural_App.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Procedural_App.dir/build.make CMakeFiles/Procedural_App.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Finished codegen for target Procedural_App"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10,11,12 "Finished codegen for target Procedural_App"
 .PHONY : CMakeFiles/Procedural_App.dir/codegen
 
 # clean rule for target.
@@ -166,7 +170,7 @@ CMakeFiles/Procedural_App.dir/clean:
 CMakeFiles/ufbx.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=14,15 "Built target ufbx"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=23,24 "Built target ufbx"
 .PHONY : CMakeFiles/ufbx.dir/all
 
 # Build rule for subdir invocation for target.
@@ -183,7 +187,7 @@ ufbx: CMakeFiles/ufbx.dir/rule
 # codegen rule for target.
 CMakeFiles/ufbx.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ufbx.dir/build.make CMakeFiles/ufbx.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=14,15 "Finished codegen for target ufbx"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=23,24 "Finished codegen for target ufbx"
 .PHONY : CMakeFiles/ufbx.dir/codegen
 
 # clean rule for target.
@@ -192,13 +196,45 @@ CMakeFiles/ufbx.dir/clean:
 .PHONY : CMakeFiles/ufbx.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/imgui.dir
+
+# All Build rule for target.
+CMakeFiles/imgui.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=15,16,17,18,19,20,21,22 "Built target imgui"
+.PHONY : CMakeFiles/imgui.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/imgui.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 8
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/imgui.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" 0
+.PHONY : CMakeFiles/imgui.dir/rule
+
+# Convenience name for target.
+imgui: CMakeFiles/imgui.dir/rule
+.PHONY : imgui
+
+# codegen rule for target.
+CMakeFiles/imgui.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=15,16,17,18,19,20,21,22 "Finished codegen for target imgui"
+.PHONY : CMakeFiles/imgui.dir/codegen
+
+# clean rule for target.
+CMakeFiles/imgui.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui.dir/build.make CMakeFiles/imgui.dir/clean
+.PHONY : CMakeFiles/imgui.dir/clean
+
+#=============================================================================
 # Target rules for target dependencies/glad/CMakeFiles/glad.dir
 
 # All Build rule for target.
 dependencies/glad/CMakeFiles/glad.dir/all:
 	$(MAKE) $(MAKESILENT) -f dependencies/glad/CMakeFiles/glad.dir/build.make dependencies/glad/CMakeFiles/glad.dir/depend
 	$(MAKE) $(MAKESILENT) -f dependencies/glad/CMakeFiles/glad.dir/build.make dependencies/glad/CMakeFiles/glad.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=12,13 "Built target glad"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=13,14 "Built target glad"
 .PHONY : dependencies/glad/CMakeFiles/glad.dir/all
 
 # Build rule for subdir invocation for target.
@@ -215,7 +251,7 @@ glad: dependencies/glad/CMakeFiles/glad.dir/rule
 # codegen rule for target.
 dependencies/glad/CMakeFiles/glad.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f dependencies/glad/CMakeFiles/glad.dir/build.make dependencies/glad/CMakeFiles/glad.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=12,13 "Finished codegen for target glad"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/build/CMakeFiles" --progress-num=13,14 "Finished codegen for target glad"
 .PHONY : dependencies/glad/CMakeFiles/glad.dir/codegen
 
 # clean rule for target.

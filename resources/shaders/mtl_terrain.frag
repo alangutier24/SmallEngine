@@ -21,15 +21,15 @@ void main() {
 
     vec3 base = uKd;
 
-      if (vHeight < 120.0)
+      if (vHeight < 125.0)
     {
         base = vec3(0.25f, 0.4f, 0.15f);
     }
-    else if (vHeight > 130.0 && vHeight < 175.0)
+    else if (vHeight > 128.0 && vHeight < 172.0)
     {
          base = vec3(0.55f, 0.15f, 0.15f);
     }
-    else if (vHeight > 185.0)
+    else if (vHeight > 175.0)
     {
         base = vec3(1.0f, 1.0f, 1.0f);
     }
