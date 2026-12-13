@@ -1,4 +1,5 @@
 // app/procedural_app.cpp
+#include "ufbx.h"
 #include "window.h"
 #include "input.h"
 #include "renderer.h"
@@ -24,9 +25,11 @@
 #define WORLD_WIDTH 7500
 #define WORLD_DEPTH 7500
 #define PERLIN_SIZE 50
+#define OCTAVES 18
 #define SIZE 2000
 #define MAX_ALTURA 255
 #define STEP 1
+#define CHUNK_SIZE 32
 
 // Terreno: TERRAIN_N cuadritos por lado -> (TERRAIN_N + 1)^2 vertices.
 // El vertice (i, j) lee el pixel (i * PIXEL_STEP, j * PIXEL_STEP) del perlin.
@@ -52,6 +55,7 @@ private:
     void CreateTerrain();
     void CreateSkybox();
     void CreateClouds();
+    glm::vec2 WorldCoordinates(int i, int j);
     void fillPool(std::vector<const LoadedModel*>& pool, std::uniform_int_distribution<size_t> model, std::mt19937 rng, int index);
 
     Window   window;
@@ -106,6 +110,30 @@ private:
 
     std::vector<Vertex> terrain_vertex;
 
+    struct Chunk{
+        int cx, cz;
+        std::unique_ptr<Mesh> mesh; 
+    };
+
+    struct Coord{
+        int x, z;
+        bool operator==(const Coord& other) const
+        {
+            return x == other.x && z == other.z;
+        }
+    };
+
+    struct CoordHash
+    {
+        std::size_t operator()(const Coord& c) const
+        {
+            std::uint64_t key = (std::uint64_t)(std::uint32_t)c.x << 32
+                    | (std::uint64_t)(std::uint32_t)c.z;
+            return std::hash<std::uint64_t>{}(key);
+        }
+    };
+    std::unordered_map<Coord, Chunk, CoordHash> world; 
+
     PerlinNoise* perlin;
 
     struct MapTree
@@ -121,6 +149,7 @@ private:
     void DrawTerrain();
     void DrawSkybox();
     void DrawClouds();
+    void CreateChunk(int cx, int cy);
 
     float lastFrameTime  = 0.0f;
     bool  resourcesReady = false;
@@ -277,7 +306,9 @@ bool ProceduralApp::LoadResources()
 
     // Ya con todos los vectores llenos (y sin volver a agregarles nada),
     // es seguro guardar punteros a sus modelos.
-    perlin = new PerlinNoise(PERLIN_SIZE, WORLD_WIDTH, WORLD_DEPTH);
+    perlin = new PerlinNoise(SIZE/TERRAIN_N * 50, OCTAVES);
+    //perlin->GuardarPGM("/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/perlin3.pgm", WIDTH, HEIGHT);
+
     CreateTerrain();
     CreateMap();
     LoadTestResources();
@@ -338,8 +369,6 @@ void ProceduralApp::CreateMap()
     RegisterSpecies(fall_trees,   fall_trees_lod1,   fall_trees_lod2,   fall_pool);
     RegisterSpecies(winter_trees, winter_trees_lod1, winter_trees_lod2, winter_pool);
     RegisterSpecies(dead_trees,   dead_trees_lod1,   dead_trees_lod2,   dead_pool);
-    // for (const Tree& t : winter_trees) pool.push_back(&t.model)
-    //perlin.GuardarPGM("/Users/alangutierrezramirez/Desktop/My Games/SmallEngine/perlin2.pgm", WIDTH, HEIGHT);
 
     std::uniform_int_distribution<size_t> pickSummerModel(0, summer_pool.size() - 1);
     std::uniform_int_distribution<size_t> pickFallModel(0, fall_pool.size() - 1);
@@ -350,10 +379,10 @@ void ProceduralApp::CreateMap()
     {
         for (int x = 0; x < TERRAIN_N; x += STEP)
         {
-            // Indice de PIXEL: para decidir que tipo de arbol va aqui (4 bytes por pixel, leemos R).
-            const int pixelIndex = (y * WORLD_WIDTH + x) * 4;
-            const unsigned char pixel_x = static_cast<unsigned char>(perlin->pixels[pixelIndex]);
+            glm::vec2 coords = WorldCoordinates(y, x);
+            float perlin_height = perlin->Height(coords.y, coords.x);
 
+            perlin_height = ((perlin_height + 1 ) * 0.5f) *  MAX_ALTURA;
             // Indice de VERTICE: para saber DONDE va. Deshace lo que hace CreateTerrain:
             // vertice (i, j) -> pixel (i * PIXEL_STEP, j * PIXEL_STEP), asi que pixel (x, y) -> vertice (x / PIXEL_STEP, y / PIXEL_STEP).
             const int i = std::min(x / PIXEL_STEP, TERRAIN_N);
@@ -364,23 +393,23 @@ void ProceduralApp::CreateMap()
                 continue;
             const int vertexIndex = i * (TERRAIN_N + 1) + j;
 
-            if (pixel_x < 125)
+            if (perlin_height < 125)
             {
                 if(summer_pool.empty())continue;
 
                 fillPool(summer_pool, pickSummerModel, rng, vertexIndex);
             }
-            if (pixel_x > 128 && pixel_x < 172)
+            if (perlin_height > 128 && perlin_height < 172)
             {
                 if(fall_pool.empty())continue;
                 fillPool(fall_pool, pickFallModel, rng, vertexIndex);
             }
-           if (pixel_x > 175 && pixel_x < 215)
+           if (perlin_height > 175 && perlin_height < 215)
             {
                 if(winter_pool.empty())continue;;
                 fillPool(winter_pool, pickWinterModel, rng, vertexIndex);
             }
-            if (pixel_x > 220)
+            if (perlin_height > 220)
             {
                 if(dead_pool.empty())continue;;
                 fillPool(dead_pool, pickDeadModel, rng, vertexIndex);
@@ -388,6 +417,13 @@ void ProceduralApp::CreateMap()
         }
     }
 
+}
+
+glm::vec2 ProceduralApp::WorldCoordinates(int i, int j)
+{
+    float x = ((float)i / TERRAIN_N - 0.5f) * SIZE;
+    float z = ((float)j / TERRAIN_N - 0.5f) * SIZE;
+    return glm::vec2(x, z);
 }
 
 void ProceduralApp::CreateTerrain()
@@ -416,10 +452,10 @@ void ProceduralApp::CreateTerrain()
             // El vertice (i, j) lee el pixel (px, pz) de la imagen. Primero el indice, luego la lectura.
             int px = std::min(i * pixelStep, WORLD_WIDTH - 1);
             int pz = std::min(j * pixelStep, WORLD_DEPTH - 1);
-            int index = (pz * WORLD_WIDTH + px) * 4;   // 4 bytes por pixel (RGBA), leemos R
 
-            unsigned char valor = static_cast<unsigned char>(perlin->pixels[index]);
-            float y = (valor / 255.0f) * alturaMax;
+            glm::vec2 coords = WorldCoordinates(i, j);
+            float valor = perlin->Height(x,z);
+            float y = ((valor + 1 ) * 0.5f) *  MAX_ALTURA;
 
             terrain_vertex.push_back({{x, y - TERRAIN_Y_OFFSET, z}, {0, 1, 0}, {(float)i / N, (float)j / N}});
         }
@@ -469,6 +505,11 @@ void ProceduralApp::CreateTerrain()
 
     terrain = std::make_unique<Mesh>(terrain_vertex, indices);
     terrainMaterial.diffuse = glm::vec3(0.25f, 0.4f, 0.15f);
+}
+
+void ProceduralApp::CreateChunk(int cx, int cy)
+{
+    //for(int i = 0; i; )
 }
 
 void ProceduralApp::CreateSkybox()

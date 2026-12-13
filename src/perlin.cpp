@@ -2,55 +2,19 @@
 #include "glm/glm.hpp"
 #include <cmath>
 
-PerlinNoise::PerlinNoise(const unsigned int size, const unsigned int windowWidth, const unsigned int windowHeight)
+PerlinNoise::PerlinNoise(const unsigned int scale_, unsigned int octaves_,  float freq_, float amp_)
 {
-    pixels = new glm::int8[windowWidth * windowHeight * 4];
- 
-    for (int x = 0; x < windowWidth; x++)
-    {
-        for (int y = 0; y < windowHeight; y++)
-        {
-            int index = (y * windowWidth + x) * 4;
- 
-            
-            float val = 0;
- 
-            float freq = 1;
-            float amp = 1;
- 
-            for (int i = 0; i < 12; i++)
-            {
-                val += Perlin(x * freq / size, y * freq / size) * amp;
- 
-                freq *= 2;
-                amp /= 2;
- 
-            }
- 
-            // Contrast
-            val *= 1.2;
-            
-            // Clipping
-            if (val > 1.0f)
-                val = 1.0f;
-            else if (val < -1.0f)
-                val = -1.0f;
- 
-            // Convert 1 to -1 into 255 to 0
-            int color = (int)(((val + 1.0f) * 0.5f) * 255);
- 
-            // Set pixel color
-            pixels[index] = color;
-            pixels[index + 1] = color;
-            pixels[index + 2] = color;
-            pixels[index + 3] = 255;
-        }
-    }
+
+    scale = scale_;
+    octaves = octaves_;
+    freq = freq_;
+    amp = amp_;
+
 }
 
 PerlinNoise::~PerlinNoise()
 {
-
+    free(pixels);
 }
 
 glm::vec2 PerlinNoise::randomGradient(int ix, int iy) {
@@ -92,8 +56,8 @@ float PerlinNoise::interpolate(float a0, float a1, float w)
 
 float PerlinNoise::Perlin(float x, float y)
 {
-    int x0 = (int)x;
-    int y0 = (int)y;
+    int x0 = floor(x);
+    int y0 = floor(y);
     int x1 = x0 + 1;
     int y1 = y0 + 1;
 
@@ -113,20 +77,45 @@ float PerlinNoise::Perlin(float x, float y)
     return value;
 }
   
-void PerlinNoise::GuardarPGM(const char* ruta, int width, int height)
-{
-    std::ofstream ofs(ruta, std::ios::binary);   // binary es importante
-    ofs << "P5\n" << width << " " << height << "\n255\n";
+// void PerlinNoise::GuardarPGM(const char* ruta, int width, int height)
+// {
+//     std::ofstream ofs(ruta, std::ios::binary);   // binary es importante
+//     ofs << "P5\n" << width << " " << height << "\n255\n";
 
-    for (int y = 0; y < height; ++y)
-    {
-        for (int x = 0; x < width; ++x)
-        {
-            int index = (y * width + x) * 4;
-            unsigned char gris = pixels[index];
-            ofs.write(reinterpret_cast<const char*>(&gris), 1);
-        }
-    }
-}
+//     for (int y = 0; y < height; ++y)
+//     {
+//         for (int x = 0; x < width; ++x)
+//         {
+//             int index = (y * width + x) * 4;
+//             unsigned char gris = pixels[index];
+//             ofs.write(reinterpret_cast<const char*>(&gris), 1);
+//         }
+//     }
+// }
     
-   
+float PerlinNoise::Height(double worldX, double worldY){
+
+    float frequencie = freq;
+    float amplitud = amp;
+
+    float val = 0;
+
+    for (int i = 0; i < octaves; i++)
+    {
+        val += Perlin(worldX * frequencie / scale, worldY * frequencie / scale) * amplitud;
+
+        frequencie *= 2;
+        amplitud /= 2;
+    }
+
+    // Contrast
+    val *= 1.2;
+    
+    // Clipping
+    if (val > 1.0f)
+        val = 1.0f;
+    else if (val < -1.0f)
+        val = -1.0f;
+
+    return val;
+}   
